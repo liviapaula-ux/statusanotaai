@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório Estratégico - Eleição de Benefícios 2026</title>
+    <style>
+        :root {
+            --primary-red: #cc0000;
+            --dark-black: #1a1a1a;
+            --light-gray: #f8f8f8;
+            --medium-gray: #4a4a4a;
+            --border-gray: #e0e0e0;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            color: var(--dark-black);
+            background-color: #ededed;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary-red);
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        h1 {
+            color: var(--dark-black);
+            margin: 0;
+            font-size: 22px;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+
+        .date-label {
+            color: var(--medium-gray);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* Dashboard Stats - White & Smaller */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+
+        .stat-card {
+            background: var(--white);
+            border: 1px solid var(--border-gray);
+            padding: 15px;
+            border-radius: 4px;
+            text-align: left;
+            border-left: 4px solid var(--primary-red);
+        }
+
+        .stat-value {
+            display: block;
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--dark-black);
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        /* Content Sections */
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: var(--white);
+            background: var(--dark-black);
+            font-size: 14px;
+            display: inline-block;
+            padding: 5px 15px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .details-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .details-table th {
+            text-align: left;
+            background: var(--light-gray);
+            padding: 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--border-gray);
+        }
+
+        .details-table td {
+            padding: 12px;
+            font-size: 13px;
+            border-bottom: 1px solid var(--border-gray);
+            vertical-align: top;
+        }
+
+        .vol-badge {
+            background: var(--primary-red);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .perc-badge {
+            background: var(--dark-black);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 10px;
+            margin-left: 5px;
+        }
+
+        .highlight-text {
+            color: var(--primary-red);
+            font-weight: 600;
+        }
+
+        /* Status Section */
+        .status-box {
+            background: #fdfdfd;
+            border: 1px solid var(--border-gray);
+            padding: 20px;
+            border-top: 4px solid var(--primary-red);
+        }
+
+        .status-header {
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pulse-icon {
+            width: 10px;
+            height: 10px;
+            background-color: var(--primary-red);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-gray);
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: var(--medium-gray);
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Consolidado Eleição de Benefícios</h1>
+        <div class="date-label">Atualizado em: 13/04/2026</div>
+    </header>
+
+    <!-- KPIs - Updated with 89% participation -->
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span class="stat-value">336</span>
+            <span class="stat-label">Eleições (89%)</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-value">226</span>
+            <span class="stat-label">Dep. Incluídos</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-value">43</span>
+            <span class="stat-label">Plantões Realizados</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-value">375</span>
+            <span class="stat-label">Elegíveis Total</span>
+        </div>
+    </div>
+
+    <!-- Ranking de Temas -->
+    <section>
+        <h2>📊 Ranking de Temas Abordados</h2>
+        <table class="details-table">
+            <thead>
+                <tr>
+                    <th width="100">Casos / %</th>
+                    <th width="220">Tema</th>
+                    <th>Detalhamento Estratégico</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="vol-badge">16</span><span class="perc-badge">100%</span></td>
+                    <td><strong>Eleição de Benefícios</strong></td>
+                    <td>Processos na plataforma <span class="highlight-text">Beneflex</span>, navegação e confirmação de encerramento das etapas.</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">13</span><span class="perc-badge">81,2%</span></td>
+                    <td><strong>Aprovação de Dependentes</strong></td>
+                    <td>Documentação (IR, Certidões) e forte preocupação com o <span class="highlight-text">prazo de 8h</span> para aprovação antes do deadline.</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">13</span><span class="perc-badge">81,2%</span></td>
+                    <td><strong>Planos de Saúde/Odonto</strong></td>
+                    <td>Urgência em garantir cobertura para evitar <span class="highlight-text">carência</span>, especialmente para dependentes ascendentes (pais).</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">11</span><span class="perc-badge">68,8%</span></td>
+                    <td><strong>Sistema/Plataforma</strong></td>
+                    <td>Dúvidas técnicas de uso, visualização de status e conferência de pacotes selecionados.</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">06</span><span class="perc-badge">37,5%</span></td>
+                    <td><strong>Problemas Técnicos</strong></td>
+                    <td>Erros de processamento e falhas de acesso reportadas durante o fluxo de eleição.</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">05</span><span class="perc-badge">31,2%</span></td>
+                    <td><strong>Vale Refeição/Alimentação</strong></td>
+                    <td>Definição de valores e escolha do mix ideal entre <span class="highlight-text">VA e VR</span> no pacote.</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">04</span><span class="perc-badge">25%</span></td>
+                    <td><strong>Prazos e Urgências</strong></td>
+                    <td>Ansiedade gerada pela proximidade do encerramento e necessidade de validação imediata do RH.</td>
+                </tr>
+                <tr>
+                    <td><span class="vol-badge">03</span><span class="perc-badge">18,8%</span></td>
+                    <td><strong>Benefício Creche</strong></td>
+                    <td>Esclarecimento sobre procedimentos pós-eleição de pontos e cadastro escolar.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Status Predominante -->
+    <section>
+        <div class="status-box">
+            <div class="status-header">
+                <span class="pulse-icon"></span>
+                Status Predominante: URGÊNCIA EM FINALIZAÇÃO
+            </div>
+            <p style="font-size: 14px; margin: 0; color: var(--medium-gray);">
+                O clima atual é de <span class="highlight-text">reta final</span>. A maioria dos atendimentos foca na garantia de que os dependentes foram aprovados a tempo para não perderem o prazo da eleição principal, visando principalmente a isenção de carência nos planos de saúde.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div>Gestão de Benefícios Anota AI</div>
+        <div><strong>Deadline Final: 14/04</strong> | Faltam 39 elegíveis</div>
+    </footer>
+</div>
+
+</body>
+</html>
